@@ -1,0 +1,19 @@
+{
+  "key_id": "ge-broadcast-release-202612",
+  "payload": {
+    "schema": 1,
+    "components": [
+      {
+        "id": "app",
+        "version": "0.4.6",
+        "minimum_app": "0.4.5",
+        "date": "2026-12-02",
+        "size": 163739209,
+        "sha256": "0aeb9fb028175092f118a6c03f1e87b4a0abb24a11ffdef4a7f602c07c43ffea",
+        "url": "https://github.com/tzekang262/ge-broadcast-releases/releases/download/v0.4.6/ge-broadcast-0.4.6-windows-x64-update.zip",
+        "changes": "正式更新中心與簽章驗證；程式名稱不帶版本，版本移至右下角；保留個人資料及既有功能。"
+      }
+    ]
+  },
+  "signature": "lZKemXuQNzFu99BaBYtYUkMRY0BWBna751t4ezCOkccz3VOe/BQEZHaHz9hmpjXL8nCl8kfUrcqRc8NTe0VfDg=="
+}
